@@ -35,6 +35,10 @@ extern PixelBuf bg, bbg, fg;
 		} \
 	} while (0)
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 // fill the screen with background color
 void nes_set_bg_color(int c);
 
@@ -49,5 +53,11 @@ void nes_hal_init();
 
 // query key-press status
 int nes_key_state(int b);
+
+void wait_for_frame();
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif
