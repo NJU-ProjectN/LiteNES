@@ -79,8 +79,6 @@ void fce_init()
     cpu_reset();
 }
 
-void wait_for_frame();
-
 void fce_run()
 {
     while(1)
