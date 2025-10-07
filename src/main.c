@@ -23,7 +23,7 @@ How does the emulator work?
 
 static char rom[1048576];
 
-void do_exit() // normal exit at SIGINT
+void do_exit(int signum) // normal exit at SIGINT
 {
     kill(getpid(), SIGKILL);
 }
